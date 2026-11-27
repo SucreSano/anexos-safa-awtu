@@ -1,0 +1,29 @@
+{
+  "name": "anexos-safa-awtu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Repositorio digital de anexos del proyecto Safa Awtu Yachakunapaq",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pdfs": "node scripts/generate-placeholder-pdfs.mjs",
+    "icons": "node scripts/generate-icons-css.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "pinia": "^3.0.1",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^26.0.0",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.5"
+  }
+}

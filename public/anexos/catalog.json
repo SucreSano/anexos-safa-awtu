@@ -1,0 +1,86 @@
+{
+  "demo": true,
+  "nota": "Los PDF incluidos son marcadores de posición de demostración creados por scripts/generate-placeholder-pdfs.mjs. Reemplace public/anexos por los documentos oficiales del proyecto.",
+  "anexos": [
+    {
+      "id": "anexo-01",
+      "file": "anexo-01-seguridad-taller.pdf",
+      "titulo": "Seguridad e higiene en el taller automotriz",
+      "categoria": "Seguridad",
+      "anio": 2024,
+      "descripcion": "Normas básicas de protección personal, señalización, manejo de herramientas y prevención de riesgos dentro del taller.",
+      "etiquetas": ["seguridad", "taller", "protección", "riesgos", "herramientas"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-02",
+      "file": "anexo-02-sistemas-electricos.pdf",
+      "titulo": "Fundamentos de los sistemas eléctricos del automóvil",
+      "categoria": "Electricidad",
+      "anio": 2024,
+      "descripcion": "Conceptos de voltaje, corriente y resistencia aplicados a los circuitos del vehículo, con ejemplos de medición y lectura de diagramas.",
+      "etiquetas": ["electricidad", "circuitos", "voltaje", "multímetro", "diagramas"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-03",
+      "file": "anexo-03-diagnostico-obd2.pdf",
+      "titulo": "Diagnóstico electrónico con escáner OBD-II",
+      "categoria": "Diagnóstico",
+      "anio": 2025,
+      "descripcion": "Uso del puerto de diagnóstico, lectura e interpretación de códigos de falla y registro de datos en tiempo real.",
+      "etiquetas": ["obd-ii", "escáner", "códigos de falla", "diagnóstico", "electrónica"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-04",
+      "file": "anexo-04-mantenimiento-preventivo.pdf",
+      "titulo": "Mantenimiento preventivo del motor de combustión",
+      "categoria": "Mantenimiento",
+      "anio": 2024,
+      "descripcion": "Calendario de revisiones, cambio de fluidos y filtros, inspección de correas y buenas prácticas de conservación del motor.",
+      "etiquetas": ["mantenimiento", "motor", "filtros", "aceite", "revisiones"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-05",
+      "file": "anexo-05-circuito-carga.pdf",
+      "titulo": "Circuito de carga y sistema de arranque",
+      "categoria": "Electricidad",
+      "anio": 2025,
+      "descripcion": "Funcionamiento del alternador, la batería y el motor de arranque, con procedimientos de comprobación y localización de fallas.",
+      "etiquetas": ["alternador", "batería", "arranque", "carga", "circuitos"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-06",
+      "file": "anexo-06-sensores-actuadores.pdf",
+      "titulo": "Sensores y actuadores en la gestión del motor",
+      "categoria": "Electrónica",
+      "anio": 2025,
+      "descripcion": "Tipos de sensores, señales de entrada y salida, y pruebas básicas de actuadores dentro del sistema de gestión electrónica.",
+      "etiquetas": ["sensores", "actuadores", "señales", "electrónica", "motor"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-07",
+      "file": "anexo-07-practicas-laboratorio.pdf",
+      "titulo": "Guía de prácticas de laboratorio automotriz",
+      "categoria": "Prácticas",
+      "anio": 2025,
+      "descripcion": "Estructura de una práctica: objetivos, materiales, procedimiento, mediciones, análisis de resultados y conclusiones.",
+      "etiquetas": ["prácticas", "laboratorio", "procedimiento", "mediciones", "informe"],
+      "autor": "Equipo Safa Awtu"
+    },
+    {
+      "id": "anexo-08",
+      "file": "anexo-08-glosario-quechua.pdf",
+      "titulo": "Glosario técnico automotriz quechua–español",
+      "categoria": "Glosario",
+      "anio": 2026,
+      "descripcion": "Términos frecuentes del taller automotriz presentados en quechua y español para apoyar la enseñanza bilingüe.",
+      "etiquetas": ["glosario", "quechua", "español", "vocabulario", "términos"],
+      "autor": "Equipo Safa Awtu"
+    }
+  ]
+}
